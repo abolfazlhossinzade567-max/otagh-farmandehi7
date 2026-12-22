@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اتاق فرماندهی | ابوالفضل حسین‌زاده</title>
+<style>
+:root{--bg:#071511;--panel:#10251d;--panel2:#163328;--line:#315846;--gold:#e5bd69;--mint:#9ed9b4;--txt:#f3f5ed;--muted:#b7c9bd;--red:#d88978}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1d4935 0,#0b1d16 38%,#06110d 100%);color:var(--txt);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.wrap{max-width:980px;margin:auto;padding:22px 16px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mint);font-size:13px}
+.brand{letter-spacing:.3px}.hero{margin:22px 0 18px;padding:26px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#183b2b,#0d2119 72%);box-shadow:0 18px 55px #0006}
+.kicker{color:var(--gold);font-size:13px}.hero h1{font-size:clamp(27px,5vw,43px);margin:7px 0}.hero p{color:var(--muted);margin:6px 0}
+.profile{display:flex;gap:14px;align-items:center;margin-top:20px;padding:13px 15px;border-radius:15px;background:#07171088;border:1px solid #42644e}
+.avatar{width:48px;height:48px;border-radius:14px;background:#d9b76d;color:#17251b;display:grid;place-items:center;font-size:25px;font-weight:bold}
+.profile strong{display:block;font-size:17px}.profile small{color:var(--muted)}
+.progress{height:8px;background:#233b2e;border-radius:20px;overflow:hidden;margin:18px 0 7px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--gold));transition:width .3s}
+.progress-label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.nav button{background:#10251d;border:1px solid var(--line);color:var(--muted);padding:11px 8px;border-radius:12px;cursor:pointer;font:inherit;font-size:13px}.nav button.active{background:#d9b76d;color:#18251c;border-color:#d9b76d;font-weight:bold}
+.card{background:linear-gradient(145deg,#11271e,#0b1c15);border:1px solid var(--line);border-radius:18px;padding:22px;margin:14px 0}.card h2{margin:0 0 10px;font-size:22px;color:var(--gold)}.muted{color:var(--muted)}
+.choicegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice{border:1px solid var(--line);border-radius:15px;padding:16px;background:#142d22;cursor:pointer;text-align:right;color:var(--txt);font:inherit}.choice:hover,.choice.selected{border-color:var(--gold);background:#25432f}.choice b{display:block;color:var(--mint);font-size:17px;margin-bottom:5px}
+.callout{border-right:4px solid var(--gold);background:#1a3025;padding:12px 15px;border-radius:10px;color:#e6eee7;margin:14px 0}
+.btn{border:0;border-radius:12px;background:var(--gold);color:#17251b;font:inherit;font-weight:bold;padding:11px 20px;cursor:pointer;margin:7px 4px 0 0}.btn.secondary{background:#203c2d;color:var(--txt);border:1px solid var(--line)}.btn:disabled{opacity:.4;cursor:not-allowed}
+.q{padding:16px 0;border-bottom:1px solid #294737}.q:last-child{border:0}.q h3{font-size:16px;margin:0 0 10px}.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.opt{background:#142c21;border:1px solid #345542;color:var(--txt);padding:9px 11px;border-radius:10px;text-align:right;cursor:pointer;font:inherit}.opt.selected{border-color:var(--gold);background:#2a4832}.opt.correct{border-color:#7dc79a;background:#173c2b}.opt.wrong{border-color:var(--red);background:#40251f}
+.result{padding:18px;border:1px solid var(--line);background:#142d22;border-radius:15px;margin-top:16px}.hide{display:none}.tag{display:inline-block;border:1px solid #56745c;color:var(--mint);border-radius:30px;padding:2px 10px;font-size:12px;margin:3px}
+footer{text-align:center;color:#91aa99;font-size:12px;margin-top:30px}
+@media(max-width:620px){.choicegrid,.opts{grid-template-columns:1fr}.hero{padding:20px}.card{padding:17px}.nav{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><div class="brand">✦ مرکز آموزش آمادگی دفاعی · پایه نهم</div><div>شبیه‌ساز آموزشی | صفحه ۶۵</div></div>
+ <header class="hero">
+  <div class="kicker">پرونده آموزشی شماره ۰۹-۶۵</div>
+  <h1>اتاق فرماندهی</h1>
+  <p>مسیر تصمیم‌ها؛ از شناخت منطقه تا همکاری و پشتیبانی</p>
+  <div class="profile"><div class="avatar">ا</div><div><strong>ابوالفضل حسین‌زاده</strong><small>دانش‌آموز پایه نهم · درس آمادگی دفاعی</small></div></div>
+ </header>
+ <div class="progress"><div class="bar" id="bar"></div></div>
+ <div class="progress-label"><span id="stepLabel">۰ از ۶ ایستگاه کامل شده</span><span>پرونده آموزشی</span></div>
+ <nav class="nav" id="nav">
+  <button class="active" data-step="0">۱. شروع مأموریت</button><button data-step="1">۲. شناخت منطقه</button><button data-step="2">۳. انتخاب منطقه</button><button data-step="3">۴. نقش نیروها</button><button data-step="4">۵. جمع‌بندی</button><button data-step="5">۶. آزمون نهایی</button>
+ </nav>
+ <main>
+  <section class="card step" id="s0">
+   <h2>خوش آمدی دوست!</h2>
+   <p>در این شبیه‌ساز، تو در جایگاه دانش‌آموزِ حاضر در اتاق فرماندهی قرار می‌گیری. باید دو منطقه پیشنهادی کتاب را بشناسی، درباره شرایط آن‌ها فکر کنی و نقش ارتش، سپاه و مردم را توضیح بدهی.</p>
+   <div class="callout">راهنمای آموزشی: هدف این فعالیت، تمرین تحلیل، تصمیم‌گیری مسئولانه و شناخت اهمیت همکاری است؛ سناریو جنبه آموزشی و فرضی دارد.</div>
+   <p><span class="tag">شناخت جغرافیا</span><span class="tag">تصمیم‌گیری</span><span class="tag">همکاری</span><span class="tag">پشتیبانی</span></p>
+   <button class="btn" onclick="go(1)">شروع مسیر ←</button>
+  </section>
+  <section class="card step hide" id="s1">
+   <h2>ایستگاه دوم: شناخت دو منطقه</h2>
+   <p>در فعالیت کتاب، برای انتخاب منطقه عملیات، دو گزینه پیش روی شماست:</p>
+   <div class="choicegrid">
+    <div class="choice"><b>منطقه الف · دشت صاف و وسیع</b>فضای باز و جاده‌های مناسب؛ حرکت خودروها در آن آسان‌تر است و امکان دیده‌شدن نیز بیشتر است.</div>
+    <div class="choice"><b>منطقه ب · هور و نیزار</b>دارای آبراهه‌ها، نیزارها و زمین‌های گل‌آلود؛ عبور تجهیزات سنگین در آن دشوارتر است.</div>
+   </div>
+   <div class="callout">نکته کلیدی کتاب: ویژگی‌های طبیعی هر منطقه می‌تواند بر میزان کارایی تجهیزات و دشواری رفت‌وآمد اثر بگذارد.</div>
+   <button class="btn" onclick="go(2)">ادامه به انتخاب منطقه ←</button>
+  </section>
+  <section class="card step hide" id="s2">
+   <h2>ایستگاه سوم: انتخاب و استدلال</h2>
+   <p>فرض کن دشمن تانک‌ها و توپخانه‌هایش را در دشت مستقر کرده است. بر اساس توضیحات کتاب، کدام منطقه را به‌عنوان محور اصلی عملیات انتخاب می‌کنی؟</p>
+   <div class="choicegrid" id="regionChoices">
+    <button class="choice" onclick="pickRegion('الف',this)"><b>منطقه الف</b>دشت صاف و وسیع با جاده‌های مناسب</button>
+    <button class="choice" onclick="pickRegion('ب',this)"><b>منطقه ب</b>هور و نیزار با آبراهه‌ها و زمین گل‌آلود</button>
+   </div>
+   <div id="regionFeedback" class="result hide"></div>
+   <button class="btn" onclick="go(3)">ادامه ←</button>
+  </section>
+  <section class="card step hide" id="s3">
+   <h2>ایستگاه چهارم: نقش‌آفرینی و همکاری</h2>
+   <p>در موفقیت عملیات، هر گروه می‌تواند مسئولیت‌هایی داشته باشد. موارد زیر را بخوان:</p>
+   <div class="callout"><b>ارتش:</b> بهره‌گیری از توان تخصصی، تجهیزات و امکانات دفاعی و پشتیبانی.</div>
+   <div class="callout"><b>سپاه:</b> همکاری در برنامه‌ریزی، سازمان‌دهی و هماهنگی نیروها و ظرفیت‌های دفاعی.</div>
+   <div class="callout"><b>مردم:</b> پشتیبانی مردمی، کمک‌رسانی، تأمین نیازهای ضروری و تقویت روحیه و همبستگی.</div>
+   <p class="muted">پرسش برای فکر کردن: اگر یکی از این بخش‌ها همکاری نکند، چه بخشی از کار دچار مشکل می‌شود؟</p>
+   <button class="btn" onclick="go(4)">ادامه ←</button>
+  </section>
+  <section class="card step hide" id="s4">
+   <h2>ایستگاه پنجم: جمع‌بندی مأموریت</h2>
+   <p>پاسخ پیشنهادی فعالیت صفحه ۶۵:</p>
+   <ol>
+    <li><b>انتخاب منطقه:</b> منطقه هور و نیزار؛ زیرا زمین گل‌آلود و آبراهه‌ها می‌توانند حرکت تجهیزات سنگین دشمن را محدود کنند و از برتری آن‌ها در دشت بکاهند.</li>
+    <li><b>نقش ارتش، سپاه و مردم:</b> موفقیت به تقسیم مسئولیت، هماهنگی، پشتیبانی و مشارکت همگانی وابسته است. ارتش از توان تخصصی و تجهیزات دفاعی، سپاه از ظرفیت سازمان‌دهی و هماهنگی، و مردم از پشتیبانی و کمک‌رسانی برخوردارند.</li>
+   </ol>
+   <div class="callout">نتیجه: شناخت محیط، تصمیم‌گیری سنجیده و همکاری بخش‌های مختلف، پایه‌های مهم دفاع و مدیریت شرایط دشوار هستند.</div>
+   <button class="btn" onclick="go(5)">ورود به آزمون نهایی ←</button>
+  </section>
+  <section class="card step hide" id="s5">
+   <h2>ایستگاه ششم: آزمون چهارگزینه‌ای دشوار</h2>
+   <p class="muted">۱۰ سؤال · هر پاسخ درست ۱ امتیاز · در پایان نتیجه‌ات نمایش داده می‌شود.</p>
+   <div id="quiz"></div>
+   <button class="btn" id="submit" onclick="grade()">ثبت پاسخ‌ها و مشاهده نتیجه</button>
+   <div id="score" class="result hide"></div>
+   <button class="btn secondary" onclick="restart()">شروع دوباره مسیر</button>
+  </section>
+ </main>
+ <footer>طراحی آموزشی بر اساس فعالیت «طراحی در اتاق فرماندهی» · آمادگی دفاعی پایه نهم · تهیه‌کننده: ابوالفضل حسین‌زاده</footer>
+</div>
+<script>
+const answers=[1,0,2,1,2,0,1,0,2,1];
+const questions=[
+["اگر دشمن تانک‌ها و توپخانه‌های خود را در دشت مستقر کرده باشد، کدام ویژگی منطقه هور و نیزار در تحلیل کتاب مهم‌تر است؟",["وجود جاده‌های مستقیم و فراوان","دشواری حرکت تجهیزات سنگین در زمین گل‌آلود و آبراهه‌ها","نبود هیچ مانع طبیعی","امکان حرکت سریع همه خودروها"]],
+["کدام گزینه نقش پشتیبانی ارتش را دقیق‌تر بیان می‌کند؟",["بهره‌گیری از توان تخصصی و امکانات دفاعی","فقط تهیه غذا برای مردم","جایگزین‌کردن همه نهادها","انجام امور فرهنگی به‌تنهایی"]],
+["چرا شناخت ویژگی‌های طبیعی منطقه پیش از تصمیم‌گیری اهمیت دارد؟",["چون همه مناطق شرایط یکسان دارند","چون نقشه جای شناخت محیط را می‌گیرد","چون شرایط زمین بر رفت‌وآمد و کارایی امکانات اثر می‌گذارد","چون تصمیم‌گیری را غیرضروری می‌کند"]],
+["کدام مورد نمونه‌ای از پشتیبانی مردم است؟",["نادیده‌گرفتن نیازهای عمومی","کمک‌رسانی و تأمین نیازهای ضروری و تقویت همبستگی","تصمیم‌گیری به‌جای همه مسئولان","قطع ارتباط با نیروهای امدادی"]],
+["کدام نتیجه از هماهنگی ارتش، سپاه و مردم به دست می‌آید؟",["افزایش کارهای موازی و بی‌ارتباط","حذف نیاز به برنامه‌ریزی","استفاده بهتر از توانایی‌ها و امکانات گوناگون","بی‌اهمیت شدن پشتیبانی"]],
+["چرا نمی‌توان یک منطقه را بدون توجه به شرایط آن، همیشه بهترین گزینه دانست؟",["زیرا ویژگی‌های جغرافیایی و شرایط هر موقعیت متفاوت است","زیرا زمین هیچ اثری بر تصمیم ندارد","زیرا فقط تعداد تجهیزات مهم است","زیرا بررسی شرایط باعث اتلاف همیشگی وقت می‌شود"]],
+["کدام عبارت رابطه شناخت محیط و تصمیم‌گیری را درست بیان می‌کند؟",["شناخت محیط فقط پس از پایان کار لازم است","شناخت محیط به انتخاب آگاهانه‌تر کمک می‌کند","شناخت محیط فقط برای مردم کاربرد دارد","شناخت محیط مانع همکاری می‌شود"]],
+["اگر پشتیبانی مردمی و امدادرسانی انجام نشود، کدام حوزه بیشتر آسیب می‌بیند؟",["تأمین نیازهای ضروری و پشتیبانی","شناخت ویژگی‌های طبیعی زمین","ترسیم نقشه جغرافیایی به‌تنهایی","ثبت نام دانش‌آموزان"]],
+["کدام گزینه نشانه تصمیم‌گیری سنجیده در اتاق فرماندهی است؟",["انتخاب عجولانه بدون بررسی","توجه صرف به یک عامل","سنجیدن شرایط، توانایی‌ها و محدودیت‌ها","نادیده‌گرفتن اطلاعات موجود"]],
+["پیام اصلی فعالیت صفحه ۶۵ چیست؟",["تجهیزات به‌تنهایی برای موفقیت کافی‌اند","شناخت منطقه و هماهنگی و همکاری اهمیت دارند","مشارکت مردم هیچ نقشی ندارد","برنامه‌ریزی ضرورتی ندارد"]]
+];
+function renderQuiz(){document.getElementById('quiz').innerHTML=questions.map((q,i)=>`<div class="q" id="q${i}"><h3>${i+1}. ${q[0]}</h3><div class="opts">${q[1].map((a,j)=>`<button class="opt" onclick="choose(${i},${j},this)">${'الفبجد'[j]}) ${a}</button>`).join('')}</div></div>`).join('')}
+let chosen={};function choose(i,j,el){chosen[i]=j;document.querySelectorAll(`#q${i} .opt`).forEach(x=>x.classList.remove('selected'));el.classList.add('selected')}
+function grade(){let score=0;questions.forEach((q,i)=>{let opts=document.querySelectorAll(`#q${i} .opt`);opts.forEach((o,j)=>{o.disabled=true;if(j===answers[i])o.classList.add('correct');if(chosen[i]===j&&j!==answers[i])o.classList.add('wrong')});if(chosen[i]===answers[i])score++});let box=document.getElementById('score');box.classList.remove('hide');box.innerHTML=`<h3>نتیجه آزمون: ${score} از ۱۰</h3><p>${score>=9?'عالی! تسلط بسیار خوبی بر موضوع داری.':score>=7?'آفرین! عملکردت خوب است؛ پاسخ‌های نادرست را مرور کن.':score>=5?'خوب پیش رفتی؛ بخش جمع‌بندی را دوباره بخوان.':'پیشنهاد می‌شود ایستگاه‌های شناخت منطقه و نقش نیروها را دوباره مرور کنی.'}</p><p>پاسخ درست هر سؤال با رنگ سبز مشخص شده است.</p>`;document.getElementById('submit').disabled=true;box.scrollIntoView({behavior:'smooth',block:'center'})}
+function pickRegion(v,el){document.querySelectorAll('#regionChoices .choice').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');let f=document.getElementById('regionFeedback');f.classList.remove('hide');f.innerHTML=v==='ب'?'<b>انتخاب مناسب بر اساس سناریوی کتاب.</b><br>زمین گل‌آلود و آبراهه‌ها می‌توانند حرکت تجهیزات سنگین را دشوارتر کنند.':'<b>این انتخاب با نکته اصلی سناریو هماهنگ نیست.</b><br>در این فرض، دشت باز امکان استفاده بهتر از تجهیزات سنگین را فراهم می‌کند؛ ویژگی‌های هور و نیزار باید بررسی شود.'}
+let current=0,done=new Set();function go(n){done.add(current);current=n;document.querySelectorAll('.step').forEach((s,i)=>s.classList.toggle('hide',i!==n));document.querySelectorAll('.nav button').forEach((b,i)=>b.classList.toggle('active',i===n));document.getElementById('bar').style.width=(done.size/6*100)+'%';document.getElementById('stepLabel').textContent=Math.min(done.size,6)+' از ۶ ایستگاه کامل شده';window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.step)));
+function restart(){chosen={};done.clear();document.getElementById('submit').disabled=false;document.getElementById('score').classList.add('hide');document.getElementById('regionFeedback').classList.add('hide');document.querySelectorAll('#regionChoices .choice').forEach(x=>x.classList.remove('selected'));renderQuiz();go(0)}
+renderQuiz();
+</script>
+</body></html>
